@@ -1,9 +1,13 @@
 {
- "cover": "/home/claude/ecm/src/cover_slides.png",
- "primary": "#B3202A", "secondary": "#14295A", "background": "#FCF6EB", "accent": "#F4C76A",
+ "cover": "/home/claude/ecm/src/cover.png",
+ "primary": "#B3202A",
+ "secondary": "#14295A",
+ "background": "#FCF6EB",
+ "accent": "#F4C76A",
  "swipe_text": "swipe for the details",
  "page_title": "Straight from the guide",
  "more_title": "+ 25 hidden-gem markets",
  "cta": "Link in bio",
- "pin_cta": "Get the guide"
+ "pin_cta": "Get the guide",
+ "note": "From 2026-11-29 (Charlize): show the full cover with the author name on slides and pins. Captions and voice-overs still never mention the author."
 }

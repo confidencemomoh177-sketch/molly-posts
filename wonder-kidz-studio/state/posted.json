@@ -594,6 +594,227 @@
    "time": "16:00",
    "week": "2026-11-23",
    "kind": "carousel_video"
+  },
+  {
+   "n": 1,
+   "key": "gingerbread_maze",
+   "date": "2026-11-30",
+   "time": "09:00",
+   "week": "2026-11-30",
+   "book": "activity",
+   "pdf_page": 13
+  },
+  {
+   "n": 2,
+   "key": "connect_10",
+   "date": "2026-11-30",
+   "time": "13:00",
+   "week": "2026-11-30",
+   "book": "activity",
+   "pdf_page": 15
+  },
+  {
+   "n": 3,
+   "key": "advent_day1",
+   "date": "2026-11-30",
+   "time": "20:00",
+   "week": "2026-11-30",
+   "book": "countdown",
+   "pdf_page": 7
+  },
+  {
+   "n": 4,
+   "key": "ispy_bakery",
+   "date": "2026-12-01",
+   "time": "09:00",
+   "week": "2026-11-30",
+   "book": "activity",
+   "pdf_page": 25
+  },
+  {
+   "n": 5,
+   "key": "snowy_lines",
+   "date": "2026-12-01",
+   "time": "13:00",
+   "week": "2026-11-30",
+   "book": "activity",
+   "pdf_page": 49
+  },
+  {
+   "n": 6,
+   "key": "wish_list_story",
+   "date": "2026-12-01",
+   "time": "20:00",
+   "week": "2026-11-30",
+   "book": "countdown",
+   "pdf_page": 9
+  },
+  {
+   "n": 7,
+   "key": "spot_diff_fireplace",
+   "date": "2026-12-02",
+   "time": "09:00",
+   "week": "2026-11-30",
+   "book": "activity",
+   "pdf_page": 29
+  },
+  {
+   "n": 8,
+   "key": "cocoa_mug",
+   "date": "2026-12-02",
+   "time": "13:00",
+   "week": "2026-11-30",
+   "book": "countdown",
+   "pdf_page": 16
+  },
+  {
+   "n": 9,
+   "key": "draw_pip",
+   "date": "2026-12-02",
+   "time": "20:00",
+   "week": "2026-11-30",
+   "book": "activity",
+   "pdf_page": 59
+  },
+  {
+   "n": 10,
+   "key": "odd_one_stockings",
+   "date": "2026-12-03",
+   "time": "09:00",
+   "week": "2026-11-30",
+   "book": "activity",
+   "pdf_page": 38
+  },
+  {
+   "n": 11,
+   "key": "waddles_jokes",
+   "date": "2026-12-03",
+   "time": "13:00",
+   "week": "2026-11-30",
+   "book": "activity",
+   "pdf_page": 76
+  },
+  {
+   "n": 12,
+   "key": "finish_snowman",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "week": "2026-11-30",
+   "book": "countdown",
+   "pdf_page": 24
+  },
+  {
+   "n": 13,
+   "key": "connect_20_stocking",
+   "date": "2026-12-04",
+   "time": "09:00",
+   "week": "2026-11-30",
+   "book": "activity",
+   "pdf_page": 17
+  },
+  {
+   "n": 14,
+   "key": "scarf_pattern",
+   "date": "2026-12-04",
+   "time": "13:00",
+   "week": "2026-11-30",
+   "book": "countdown",
+   "pdf_page": 36
+  },
+  {
+   "n": 15,
+   "key": "plate_for_santa",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "week": "2026-11-30",
+   "book": "countdown",
+   "pdf_page": 54
+  },
+  {
+   "n": 16,
+   "key": "sudoku_bells",
+   "date": "2026-12-05",
+   "time": "09:00",
+   "week": "2026-11-30",
+   "book": "activity",
+   "pdf_page": 45
+  },
+  {
+   "n": 17,
+   "key": "ispy_home",
+   "date": "2026-12-05",
+   "time": "13:00",
+   "week": "2026-11-30",
+   "book": "countdown",
+   "pdf_page": 34
+  },
+  {
+   "n": 18,
+   "key": "wrapping_paper",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "week": "2026-11-30",
+   "book": "countdown",
+   "pdf_page": 42
+  },
+  {
+   "n": 19,
+   "key": "color_number_tree",
+   "date": "2026-12-06",
+   "time": "09:00",
+   "week": "2026-11-30",
+   "book": "activity",
+   "pdf_page": 68
+  },
+  {
+   "n": 20,
+   "key": "unscramble",
+   "date": "2026-12-06",
+   "time": "13:00",
+   "week": "2026-11-30",
+   "book": "countdown",
+   "pdf_page": 44
+  },
+  {
+   "n": 21,
+   "key": "finger_puppets",
+   "date": "2026-12-06",
+   "time": "20:00",
+   "week": "2026-11-30",
+   "book": "countdown",
+   "pdf_page": 48
+  },
+  {
+   "n": "C01",
+   "key": "snow_day_games",
+   "date": "2026-11-30",
+   "time": "16:00",
+   "week": "2026-11-30",
+   "kind": "carousel_video"
+  },
+  {
+   "n": "C02",
+   "key": "three_crafts",
+   "date": "2026-12-02",
+   "time": "16:00",
+   "week": "2026-11-30",
+   "kind": "carousel_video"
+  },
+  {
+   "n": "C03",
+   "key": "kindness_ideas",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "week": "2026-11-30",
+   "kind": "carousel_video"
+  },
+  {
+   "n": "C04",
+   "key": "last_four_days",
+   "date": "2026-12-06",
+   "time": "16:00",
+   "week": "2026-11-30",
+   "kind": "carousel_video"
   }
  ],
  "metricool_brand": 7850012,

@@ -48,6 +48,10 @@ Each Sunday's scheduled run follows this file from top to bottom. It builds and 
    - Activity posts: `python3 state/build.py <keys>`.
    - Coloring posts: `python3 state/color_post.py item.json`.
    - Make a contact sheet of every post's slides and the pin, then **open it and check it**: right picture, no clipped text, no author name.
+5b. **Voiceover (since week 5, approved by Charlize).** Every video (the 21 posts and the 4 carousel videos) gets an American woman's voiceover over soft music.
+   - Run `state/voiceover.py`: `voiceover(video_in, lines, video_out, music_vol=0.22)`. Lines come from each item's `vo` list: [hook, middle, CTA]. CTA for activity pages: "Grab thirty-four free Christmas printables. Link in bio!"; for countdown pages: "It's from our Cozy Christmas Countdown. Link in bio!"
+   - Voice: Coqui TTS VITS LJSpeech model (`pip install coqui-tts[codec] --break-system-packages`, `apt-get install espeak-ng`; huggingface is blocked, so load the model from the GitHub Coqui release into `/home/claude/wk/tts`). Keep lines short so each fits a ~15 s video at normal speed.
+   - Listen-check one video, then publish the voiced `video.mp4` (keep the music-only file out of the repo).
 6. **Publish.**
    - Copy each `video.mp4` and `pin.jpg` (converted from PNG) to `posts_wN/NN_key/`.
    - Commit and push. Metricool accepts the raw GitHub URLs pinned to the commit SHA directly (it re-hosts them), so Cloudinary is only a fallback if Metricool rejects a URL.

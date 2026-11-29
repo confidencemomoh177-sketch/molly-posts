@@ -503,9 +503,135 @@
    "key": "itineraries",
    "date": "2026-11-30",
    "time": "19:00"
+  },
+  {
+   "n": 85,
+   "key": "peak_weeks",
+   "date": "2026-12-01",
+   "time": "09:00"
+  },
+  {
+   "n": 86,
+   "key": "krampus_night",
+   "date": "2026-12-01",
+   "time": "13:00"
+  },
+  {
+   "n": 87,
+   "key": "bruges_belfry",
+   "date": "2026-12-01",
+   "time": "19:00"
+  },
+  {
+   "n": 88,
+   "key": "pickpockets",
+   "date": "2026-12-02",
+   "time": "09:00"
+  },
+  {
+   "n": 89,
+   "key": "lucerne",
+   "date": "2026-12-02",
+   "time": "13:00"
+  },
+  {
+   "n": 90,
+   "key": "best_market",
+   "date": "2026-12-02",
+   "time": "19:00"
+  },
+  {
+   "n": 91,
+   "key": "krakow_today",
+   "date": "2026-12-03",
+   "time": "09:00"
+  },
+  {
+   "n": 92,
+   "key": "budget_day",
+   "date": "2026-12-03",
+   "time": "13:00"
+  },
+  {
+   "n": 93,
+   "key": "esslingen",
+   "date": "2026-12-03",
+   "time": "19:00"
+  },
+  {
+   "n": 94,
+   "key": "staying_warm",
+   "date": "2026-12-04",
+   "time": "09:00"
+  },
+  {
+   "n": 95,
+   "key": "nicholas_eve",
+   "date": "2026-12-04",
+   "time": "13:00"
+  },
+  {
+   "n": 96,
+   "key": "stollen_fest",
+   "date": "2026-12-04",
+   "time": "19:00"
+  },
+  {
+   "n": 97,
+   "key": "german_souvenirs",
+   "date": "2026-12-05",
+   "time": "09:00"
+  },
+  {
+   "n": 98,
+   "key": "photo_tips",
+   "date": "2026-12-05",
+   "time": "13:00"
+  },
+  {
+   "n": 99,
+   "key": "budapest_baths",
+   "date": "2026-12-05",
+   "time": "19:00"
+  },
+  {
+   "n": 100,
+   "key": "second_advent",
+   "date": "2026-12-06",
+   "time": "09:00"
+  },
+  {
+   "n": 101,
+   "key": "first_tree",
+   "date": "2026-12-06",
+   "time": "13:00"
+  },
+  {
+   "n": 102,
+   "key": "hidden_gems_tips",
+   "date": "2026-12-06",
+   "time": "19:00"
+  },
+  {
+   "n": 103,
+   "key": "lucia_countdown",
+   "date": "2026-12-07",
+   "time": "09:00"
+  },
+  {
+   "n": 104,
+   "key": "book_ahead",
+   "date": "2026-12-07",
+   "time": "13:00"
+  },
+  {
+   "n": 105,
+   "key": "rhine_itinerary",
+   "date": "2026-12-07",
+   "time": "19:00"
   }
  ],
- "items_used": 84,
+ "items_used": 105,
  "board_id": "617978448809090278",
  "metricool_brand": 7842391,
  "store_full": "https://www.barnesandnoble.com/w/european-christmas-markets-guide-2026-2027-shelli-a-hibbard/1151461426?ean=9798179025290",
@@ -514,6 +640,7 @@
   "2026-11-08: week 2 (Nov 10-16) scheduled, 84 posts + 3 IG carousels; music now committed in ../music as m4a; slide-4 CTA moved to y=1395",
   "2026-11-09: added daily 6-slide carousels (TikTok + Instagram, 16:00 NY) Nov 10-16; replaced the 3 earlier 4-slide 9:16 IG carousels",
   "2026-11-15: week 3 (Nov 17-23) scheduled after the Nov 8-15 review: 21 posts x 4 networks + 7 carousels (TikTok+IG, 16:00 NY). More surprise/tradition hooks and carousels, fewer cost/food lists, an opinion question in every caption. Videos on Cloudinary; pins/slides from raw GitHub (Metricool re-hosts).",
-  "2026-11-22: week 4 (Nov 24-30) scheduled after the Nov 16-22 review: 21 posts x 4 networks + 7 place-based carousels (16:00 NY; TikTok photo carousel, Instagram now a music Reel of the slides). Direct 'Comment X' question in every caption; 'opens this week' angles. All media from raw GitHub @4e14f75. Nearly all photo-matched book items are now used; from week 5 reuse top performers with new hooks."
+  "2026-11-22: week 4 (Nov 24-30) scheduled after the Nov 16-22 review: 21 posts x 4 networks + 7 place-based carousels (16:00 NY; TikTok photo carousel, Instagram now a music Reel of the slides). Direct 'Comment X' question in every caption; 'opens this week' angles. All media from raw GitHub @4e14f75. Nearly all photo-matched book items are now used; from week 5 reuse top performers with new hooks.",
+  "2026-11-29: week 5 (Dec 1-7) scheduled after the Nov 23-29 review: 21 posts x 4 networks + 7 place carousels (16:00 NY). NEW: American female voice-over (Kokoro af_heart, state/add_voiceover.py) on every video incl. carousel Reels; full cover WITH author name on slides/pins (Charlize's request); captions/voice still never name the author. December timing hooks. NOTE: a separate set of 42 Metricool posts for Dec 1-7 (created 2026-11-29 ~10:46 NY, 04:00/08:00/12:00 NY) exists outside this build; awaiting Charlize's decision."
  ]
 }

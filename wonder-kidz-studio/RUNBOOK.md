@@ -1,6 +1,6 @@
 # Wonder Kidz Studio — weekly autopilot runbook
 
-Each Sunday's scheduled run follows this file from top to bottom. It builds and schedules the next **Monday–Sunday** week: 3 video slots a day × 4 platforms = 84 posts, **plus 4 carousel-style music videos a week (Mon, Wed, Fri, Sun) on TikTok and Instagram** = 8 more (92 in total). It then sends Charlize a report.
+Each Sunday's scheduled run follows this file from top to bottom. It builds and schedules the next **Monday–Sunday** week: 3 video slots a day × 4 platforms = 84 posts, **plus 4 carousel-style videos a week (Mon, Wed, Fri, Sun) on TikTok only** (since week 6; Instagram gave them 0 views) = 88 in total. It then sends Charlize a report.
 
 ## Fixed settings
 - Metricool brand "Wonder Kidz Studio", blogId **7850012**. Networks: TikTok, Instagram (REEL), YouTube (short), Pinterest.
@@ -25,6 +25,12 @@ Each Sunday's scheduled run follows this file from top to bottom. It builds and 
   - Pinterest `isAiGenerated: true`
 - TikTok needs `tiktokData.title` (use the hook).
 - Coloring posts must never claim that a child colored the page.
+
+## Week-6 format changes (approved 6 Dec)
+- Hook slide shows the page clearly in the first second: build with `g_top=0.0, g_bottom=0.96, g_start=0.40, g_pow=0.5` (see `state/build_w6.py`).
+- Instagram posts get a question in `firstCommentText` (item field `ig_first`) to start comments.
+- From ~10 Dec, the 20:00 slots carry last-minute printable gift posts (Countdown, paper chain, 3-in-1 bundle) linking to the product pages.
+- GitHub: Claude must be connected to the **confidencemomoh177-sketch** GitHub account (not handelstudio), or pushes fail with 403.
 
 ## Steps
 1. **Restore the workspace.**

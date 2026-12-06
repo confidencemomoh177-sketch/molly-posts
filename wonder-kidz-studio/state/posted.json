@@ -815,6 +815,263 @@
    "time": "16:00",
    "week": "2026-11-30",
    "kind": "carousel_video"
+  },
+  {
+   "n": 1,
+   "key": "trace_tree_star_gift",
+   "date": "2026-12-07",
+   "time": "09:00",
+   "week": "2026-12-07",
+   "book": "activity",
+   "pdf_page": 51
+  },
+  {
+   "n": 2,
+   "key": "star_picture",
+   "date": "2026-12-07",
+   "time": "13:00",
+   "week": "2026-12-07",
+   "book": "countdown",
+   "pdf_page": 32
+  },
+  {
+   "n": 3,
+   "key": "day8_trim_tree",
+   "date": "2026-12-07",
+   "time": "20:00",
+   "week": "2026-12-07",
+   "book": "countdown",
+   "pdf_page": 21
+  },
+  {
+   "n": 4,
+   "key": "spot_diff_fair",
+   "date": "2026-12-08",
+   "time": "09:00",
+   "week": "2026-12-07",
+   "book": "activity",
+   "pdf_page": 30
+  },
+  {
+   "n": 5,
+   "key": "clap_pattern",
+   "date": "2026-12-08",
+   "time": "13:00",
+   "week": "2026-12-07",
+   "book": "countdown",
+   "pdf_page": 40
+  },
+  {
+   "n": 6,
+   "key": "day9_snowman",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "week": "2026-12-07",
+   "book": "countdown",
+   "pdf_page": 23
+  },
+  {
+   "n": 7,
+   "key": "trace_numbers",
+   "date": "2026-12-09",
+   "time": "09:00",
+   "week": "2026-12-07",
+   "book": "activity",
+   "pdf_page": 55
+  },
+  {
+   "n": 8,
+   "key": "decorate_cookies",
+   "date": "2026-12-09",
+   "time": "13:00",
+   "week": "2026-12-07",
+   "book": "countdown",
+   "pdf_page": 50
+  },
+  {
+   "n": 9,
+   "key": "day10_basket",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "week": "2026-12-07",
+   "book": "countdown",
+   "pdf_page": 25
+  },
+  {
+   "n": 10,
+   "key": "waddles_jokes_cd",
+   "date": "2026-12-10",
+   "time": "09:00",
+   "week": "2026-12-07",
+   "book": "countdown",
+   "pdf_page": 38
+  },
+  {
+   "n": 11,
+   "key": "reading_fort",
+   "date": "2026-12-10",
+   "time": "13:00",
+   "week": "2026-12-07",
+   "book": "countdown",
+   "pdf_page": 52
+  },
+  {
+   "n": 12,
+   "key": "gift_certificate",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "week": "2026-12-07",
+   "book": "countdown",
+   "pdf_page": 59
+  },
+  {
+   "n": 13,
+   "key": "day11_sledding",
+   "date": "2026-12-11",
+   "time": "09:00",
+   "week": "2026-12-07",
+   "book": "countdown",
+   "pdf_page": 27
+  },
+  {
+   "n": 14,
+   "key": "favorite_moment",
+   "date": "2026-12-11",
+   "time": "13:00",
+   "week": "2026-12-07",
+   "book": "countdown",
+   "pdf_page": 56
+  },
+  {
+   "n": 15,
+   "key": "gift_paper_chain",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "week": "2026-12-07",
+   "book": "countdown",
+   "pdf_page": 57
+  },
+  {
+   "n": 16,
+   "key": "day12_gift_tags",
+   "date": "2026-12-12",
+   "time": "09:00",
+   "week": "2026-12-07",
+   "book": "countdown",
+   "pdf_page": 29
+  },
+  {
+   "n": 17,
+   "key": "star_tracker",
+   "date": "2026-12-12",
+   "time": "13:00",
+   "week": "2026-12-07",
+   "book": "countdown",
+   "pdf_page": 6
+  },
+  {
+   "n": 18,
+   "key": "gift_bundle",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "week": "2026-12-07",
+   "book": "coloring",
+   "pdf_page": 15
+  },
+  {
+   "n": 19,
+   "key": "day13_starry_night",
+   "date": "2026-12-13",
+   "time": "09:00",
+   "week": "2026-12-07",
+   "book": "countdown",
+   "pdf_page": 31
+  },
+  {
+   "n": 20,
+   "key": "cozy_words",
+   "date": "2026-12-13",
+   "time": "13:00",
+   "week": "2026-12-07",
+   "book": "activity",
+   "pdf_page": 42
+  },
+  {
+   "n": 21,
+   "key": "gift_start_now",
+   "date": "2026-12-13",
+   "time": "20:00",
+   "week": "2026-12-07",
+   "book": "countdown",
+   "pdf_page": 8
+  },
+  {
+   "n": "C01",
+   "key": "next_week_peek",
+   "date": "2026-12-07",
+   "time": "16:00",
+   "week": "2026-12-07",
+   "kind": "carousel_video",
+   "networks": [
+    "tiktok"
+   ],
+   "book": "countdown",
+   "pages": [
+    33,
+    35,
+    37
+   ]
+  },
+  {
+   "n": "C02",
+   "key": "bedtime_stories",
+   "date": "2026-12-09",
+   "time": "16:00",
+   "week": "2026-12-07",
+   "kind": "carousel_video",
+   "networks": [
+    "tiktok"
+   ],
+   "book": "countdown",
+   "pages": [
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "n": "C03",
+   "key": "gift_inside",
+   "date": "2026-12-11",
+   "time": "16:00",
+   "week": "2026-12-07",
+   "kind": "carousel_video",
+   "networks": [
+    "tiktok"
+   ],
+   "book": "countdown",
+   "pages": [
+    43,
+    45,
+    53
+   ]
+  },
+  {
+   "n": "C04",
+   "key": "music_presents_play",
+   "date": "2026-12-13",
+   "time": "16:00",
+   "week": "2026-12-07",
+   "kind": "carousel_video",
+   "networks": [
+    "tiktok"
+   ],
+   "book": "countdown",
+   "pages": [
+    39,
+    41,
+    47
+   ]
   }
  ],
  "metricool_brand": 7850012,

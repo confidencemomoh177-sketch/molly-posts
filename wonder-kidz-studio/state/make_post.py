@@ -73,10 +73,10 @@ def shadowed(img, blur=24, off=18, alpha=150):
     return sh
 
 
-def gradient(img, top=0.15, bottom=0.85, start=0.30):
+def gradient(img, top=0.15, bottom=0.85, start=0.30, pw=1.0):
     g = Image.new("L", (1, img.height))
     for y in range(img.height):
-        t = max(0, (y / img.height - start) / (1 - start))
+        t = max(0, (y / img.height - start) / (1 - start)) ** pw
         g.putpixel((0, y), int(255 * (top + (bottom - top) * t)))
     return Image.composite(Image.new("RGB", img.size, (15, 8, 5)), img, g.resize(img.size))
 
@@ -90,7 +90,7 @@ def build(r, out):
     fmt = lambda s: s.format(num=r.get("num", ""), more=r.get("more", ""))
 
     # Slide 1 - hook over the item's real photo
-    s1 = gradient(fill_frame(photo, W, H), top=r.get("g_top", 0.15), bottom=r.get("g_bottom", 0.85), start=r.get("g_start", 0.30))
+    s1 = gradient(fill_frame(photo, W, H), top=r.get("g_top", 0.15), bottom=r.get("g_bottom", 0.85), start=r.get("g_start", 0.30), pw=r.get("g_pow", 1.0))
     d = ImageDraw.Draw(s1)
     # lay out bottom-up so the block always ends above the 400 px caption zone
     f = font(SERIF, 96, 700)

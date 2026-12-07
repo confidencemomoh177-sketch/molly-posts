@@ -6,7 +6,7 @@ C = {
   yt="German Christmas Markets Close in 2 Weeks", ytd="Many German Christmas markets close on Dec 22 or 23, nearly all by mid-afternoon Dec 24.",
   pt="When Do German Christmas Markets Close in 2026?", pd=f"Many German Christmas markets close on December 22 or 23, and nearly all close by mid-afternoon on December 24. Which markets stay open after Christmas is in {G}.",
   tags=["#germany","#christmasmarkets2026"]),
-"early_dark": dict(tt="Mid-December sunsets: Stockholm about 2:50 pm, Copenhagen 3:40, Vienna and Prague 4:00, Munich 4:20, Strasbourg 4:40. The markets are lit up by mid-afternoon.", q="Comment EARLY BIRD or NIGHT OWL 👇",
+"early_dark": dict(tt="Mid-December sunsets: Stockholm about 2:50 pm, Copenhagen 3:40, Vienna and Prague 4:00, Munich 4:20, Strasbourg 4:40.", q="Comment EARLY BIRD or NIGHT OWL 👇",
   ig="December in Central Europe is cold, often damp, and dark early. Around mid-December the sun sets at about:\nStockholm 2:50 pm\nCopenhagen 3:40 pm\nVienna & Prague 4:00 pm\nCologne 4:30 pm\nStrasbourg 4:40 pm\nThe good news? The markets are lit up by mid-afternoon, so you get more hours of twinkling lights.\nPlan museums and churches for the morning and save the markets for dusk.",
   yt="Christmas Markets Light Up by Mid-Afternoon", ytd="Sunset times at Europe's Christmas markets in mid-December.",
   pt="Sunset Times at Europe's Christmas Markets in December", pd=f"In mid-December the sun sets around 2:50 pm in Stockholm and 4 pm in Vienna and Prague, so the markets are lit up by mid-afternoon. December weather city by city is in {G}.",

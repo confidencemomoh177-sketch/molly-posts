@@ -41,5 +41,11 @@ for c in CAROUSELS:
     out.append(dict(ref=f"car {c['key']} instagram", date=dt, info=base(dt, "instagram", ig, [RAW + d + "video.mp4"], {"instagramData": {
         "type": "REEL", "showReelOnFeed": True, "isAiGenerated": True}})))
     assert len(tt) < 2200 and len(ig) < 2200
+def dedupe(t):
+    lines=t.split('\n'); last=lines[-1]
+    if last.startswith('#'):
+        seen=[]; [seen.append(w) for w in last.split() if w not in seen]; lines[-1]=' '.join(seen)
+    return '\n'.join(lines)
+for p in out: p['info']['text']=dedupe(p['info']['text'])
 json.dump(out, open('mc_w6.json', 'w'), ensure_ascii=False, indent=0)
 print(len(out))

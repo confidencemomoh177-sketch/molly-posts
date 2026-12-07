@@ -326,6 +326,107 @@
     "cloudinary_prefix": "molly/w4vo/",
     "note": "user asked all videos from now on: light background music + American voiceover"
    }
+  },
+  "week5_2026-12-07_to_14": {
+   "lists": {
+    "L27": [
+     "042",
+     "060",
+     "099",
+     "033",
+     "086"
+    ],
+    "L28": [
+     "033",
+     "w2_037r",
+     "085",
+     "086"
+    ],
+    "L29": [
+     "060",
+     "w3_059",
+     "w2_055",
+     "w3_063",
+     "038"
+    ],
+    "L30": [
+     "001",
+     "045",
+     "060",
+     "w3_063"
+    ],
+    "L31": [
+     "042",
+     "011",
+     "w2_096"
+    ],
+    "L32": [
+     "w3_079",
+     "038",
+     "069",
+     "w3_059"
+    ],
+    "L33": [
+     "023",
+     "w2_025",
+     "w2_028",
+     "w2_030"
+    ],
+    "L34": [
+     "033",
+     "086",
+     "099",
+     "060"
+    ]
+   },
+   "singles_recut": {
+    "S076": "076",
+    "S069": "069",
+    "S099": "099",
+    "S037": "037",
+    "S073": "073",
+    "S090": "090",
+    "S003": "003"
+   },
+   "extra_pins": {
+    "X15": "013",
+    "X16": "001",
+    "X17": "042",
+    "X18": "047",
+    "X19": "071",
+    "X20": "005",
+    "X21": "086",
+    "X22": "033",
+    "X23": "021",
+    "X24": "045",
+    "X25": "w3_070",
+    "X26": "w2_010",
+    "X27": "035",
+    "X28": "093",
+    "X29": "098"
+   },
+   "carousels": {
+    "2026-12-07": "C22 5 jars that keep 6 months",
+    "2026-12-08": "C23 Which cookie jar are you making?",
+    "2026-12-09": "C24 Drink jars ranked by mugs",
+    "2026-12-10": "C25 Which soup jar for who?",
+    "2026-12-11": "C26 A spa night gift in 3 jars",
+    "2026-12-12": "C27 What to make when before Christmas",
+    "2026-12-13": "C28 Snack jars for holiday parties",
+    "2026-12-14": "C29 Savory jars for people who skip dessert"
+   },
+   "format": "voiceover slides (make_vo_slides.py, Kokoro af_heart via kokoro-onnx, speed 1.08) + new v3 hook slide (green band + photo) from week5_build.py",
+   "slots": {
+    "09:00": "TikTok+YouTube+pin",
+    "11:00": "extra pin",
+    "15:00": "extra pin",
+    "16:00": "carousel TikTok only",
+    "19:00": "TikTok+YouTube+Instagram reel+pin"
+   },
+   "instagram_note": "IG carousels paused this week after Instagram 'restricted activity' warning on the Nov 30 carousel; IG gets 1 reel/day",
+   "hosting": "videos Cloudinary molly/w5/<k>_video; images raw.githubusercontent pinned to commit e644b0d (Metricool copies them)",
+   "metricool_posts": 53,
+   "first_slot_missed": "Dec 7 09:00/11:00 not used (build finished after)"
   }
  },
  "photo_confirmed": {

@@ -541,7 +541,7 @@
   ],
   "video": "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/47ac73ded29e6a67fa9be5b5d3844d3ce04c473c/european-christmas-markets/carousels/food_lovers/video.mp4",
   "instagram_format": "REEL",
-  "vo": "Four Christmas markets to visit hungry. Tarte flambée in Alsace, real Christstollen in Dresden, Rostbratwurst and Lebkuchen in Nuremberg, and Alpine-Italian treats in Bolzano. Link in bio.",
+  "vo": "Four Christmas markets to visit hungry. Tarte flamb\u00e9e in Alsace, real Christstollen in Dresden, Rostbratwurst and Lebkuchen in Nuremberg, and Alpine-Italian treats in Bolzano. Link in bio.",
   "metricool_ids": {
    "tiktok": 446818724,
    "instagram": 446818833
@@ -567,7 +567,7 @@
   ],
   "video": "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/47ac73ded29e6a67fa9be5b5d3844d3ce04c473c/european-christmas-markets/carousels/vienna_day/video.mp4",
   "instagram_format": "REEL",
-  "vo": "The perfect December day in Vienna. Skate at Rathausplatz, shop the market at Schönbrunn Palace, warm up with a Melange and Sachertorte, then end with an Advent concert. Link in bio.",
+  "vo": "The perfect December day in Vienna. Skate at Rathausplatz, shop the market at Sch\u00f6nbrunn Palace, warm up with a Melange and Sachertorte, then end with an Advent concert. Link in bio.",
   "metricool_ids": {
    "tiktok": 446820052,
    "instagram": 446820115
@@ -671,7 +671,7 @@
   ],
   "video": "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/47ac73ded29e6a67fa9be5b5d3844d3ce04c473c/european-christmas-markets/carousels/handcrafts/video.mp4",
   "instagram_format": "REEL",
-  "vo": "Where to find the best handmade Christmas gifts. Nutcrackers and pyramids from the Erzgebirge, carved nativity figures in Salzburg, jury-selected folk art in Budapest, and amber in Kraków. Link in bio.",
+  "vo": "Where to find the best handmade Christmas gifts. Nutcrackers and pyramids from the Erzgebirge, carved nativity figures in Salzburg, jury-selected folk art in Budapest, and amber in Krak\u00f3w. Link in bio.",
   "metricool_ids": {
    "tiktok": 446825084,
    "instagram": 446825158
@@ -805,7 +805,7 @@
   ],
   "video": "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/55bac13aa90c06420c562d89e165051090c3787c/european-christmas-markets/carousels/medieval/video.mp4",
   "instagram_format": "REEL",
-  "vo": "Four medieval Christmas markets that feel like time travel. Rothenburg's walls, Esslingen's jesters and blacksmiths, Rattenberg lit only by candles, and Kraków's vast medieval square. Link in bio.",
+  "vo": "Four medieval Christmas markets that feel like time travel. Rothenburg's walls, Esslingen's jesters and blacksmiths, Rattenberg lit only by candles, and Krak\u00f3w's vast medieval square. Link in bio.",
   "music": "markets_jingle_bells_musicbox.wav",
   "metricool_ids": {
    "tiktok": 457346207,
@@ -864,6 +864,195 @@
   "metricool_ids": {
    "tiktok": 457348169,
    "instagram": 457348234
+  },
+  "status": "scheduled"
+ },
+ {
+  "kind": "carousel_6",
+  "key": "castles",
+  "date": "2026-12-15",
+  "time": "16:00",
+  "networks": [
+   "tiktok",
+   "instagram"
+  ],
+  "slides": [
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/castles/1.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/castles/2.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/castles/3.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/castles/4.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/castles/5.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/castles/6.jpg"
+  ],
+  "video": "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/castles/video.mp4",
+  "instagram_format": "REEL",
+  "vo": "Four Christmas markets beneath a castle.\nSkate below Heidelberg's castle, browse under Kaysersberg's ruins, shop below Edinburgh Castle, or visit Lake Bled's lakeshore market.\nLink in bio.",
+  "music": "markets_bright_guitar.wav",
+  "metricool_ids": {
+   "tiktok": 466393895,
+   "instagram": 466393961
+  },
+  "status": "scheduled"
+ },
+ {
+  "kind": "carousel_6",
+  "key": "storybook",
+  "date": "2026-12-16",
+  "time": "16:00",
+  "networks": [
+   "tiktok",
+   "instagram"
+  ],
+  "slides": [
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/storybook/1.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/storybook/2.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/storybook/3.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/storybook/4.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/storybook/5.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/storybook/6.jpg"
+  ],
+  "video": "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/storybook/video.mp4",
+  "instagram_format": "REEL",
+  "vo": "Four Christmas towns that look like a storybook.\nRothenburg's medieval walls, Colmar's six markets, Esslingen's jesters and blacksmiths, and Rattenberg, lit only by candles and torches.\nLink in bio.",
+  "music": "markets_warm_accordion.wav",
+  "metricool_ids": {
+   "tiktok": 466395374,
+   "instagram": 466395429
+  },
+  "status": "scheduled"
+ },
+ {
+  "kind": "carousel_6",
+  "key": "waterside",
+  "date": "2026-12-17",
+  "time": "16:00",
+  "networks": [
+   "tiktok",
+   "instagram"
+  ],
+  "slides": [
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/waterside/1.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/waterside/2.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/waterside/3.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/waterside/4.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/waterside/5.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/waterside/6.jpg"
+  ],
+  "video": "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/waterside/video.mp4",
+  "instagram_format": "REEL",
+  "vo": "Four Christmas markets by the water.\nLucerne by the Chapel Bridge, Bruges with its canals, Nyhavn's quay in Copenhagen, and an evening cruise past Budapest's Parliament.\nLink in bio.",
+  "music": "markets_deck_the_halls_accordion.wav",
+  "metricool_ids": {
+   "tiktok": 466396442,
+   "instagram": 466396497
+  },
+  "status": "scheduled"
+ },
+ {
+  "kind": "carousel_6",
+  "key": "lights",
+  "date": "2026-12-18",
+  "time": "16:00",
+  "networks": [
+   "tiktok",
+   "instagram"
+  ],
+  "slides": [
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/lights/1.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/lights/2.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/lights/3.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/lights/4.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/lights/5.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/lights/6.jpg"
+  ],
+  "video": "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/lights/video.mp4",
+  "instagram_format": "REEL",
+  "vo": "Four cities that put on a Christmas light show.\nStrasbourg's tunnels of light, Vienna's giant chandeliers, the sound-and-light show in Brussels, and a 3D show on Budapest's Basilica.\nLink in bio.",
+  "music": "markets_bright_bells.wav",
+  "metricool_ids": {
+   "tiktok": 466397649,
+   "instagram": 466397718
+  },
+  "status": "scheduled"
+ },
+ {
+  "kind": "carousel_6",
+  "key": "gift_bringers",
+  "date": "2026-12-19",
+  "time": "16:00",
+  "networks": [
+   "tiktok",
+   "instagram"
+  ],
+  "slides": [
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/gift_bringers/1.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/gift_bringers/2.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/gift_bringers/3.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/gift_bringers/4.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/gift_bringers/5.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/gift_bringers/6.jpg"
+  ],
+  "video": "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/gift_bringers/video.mp4",
+  "instagram_format": "REEL",
+  "vo": "Santa isn't the only one bringing gifts in Europe.\nSanta flies over Hamburg and lives on the Arctic Circle, but in much of Europe the Christkind brings the gifts, and Krampus comes with Saint Nicholas.\nLink in bio.",
+  "music": "markets_bright_guitar.wav",
+  "metricool_ids": {
+   "tiktok": 466398851,
+   "instagram": 466398881
+  },
+  "status": "scheduled"
+ },
+ {
+  "kind": "carousel_6",
+  "key": "into_2027",
+  "date": "2026-12-20",
+  "time": "16:00",
+  "networks": [
+   "tiktok",
+   "instagram"
+  ],
+  "slides": [
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/into_2027/1.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/into_2027/2.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/into_2027/3.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/into_2027/4.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/into_2027/5.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/into_2027/6.jpg"
+  ],
+  "video": "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/into_2027/video.mp4",
+  "instagram_format": "REEL",
+  "vo": "Four Christmas markets still open in the New Year.\nPrague's Old Town Square and Bolzano run until Epiphany, Tivoli until January third, and Budapest until New Year's Day.\nLink in bio.",
+  "music": "markets_bright_bells.wav",
+  "metricool_ids": {
+   "tiktok": 466648910,
+   "instagram": 466648958
+  },
+  "status": "scheduled"
+ },
+ {
+  "kind": "carousel_6",
+  "key": "capitals",
+  "date": "2026-12-21",
+  "time": "16:00",
+  "networks": [
+   "tiktok",
+   "instagram"
+  ],
+  "slides": [
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/capitals/1.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/capitals/2.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/capitals/3.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/capitals/4.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/capitals/5.jpg",
+   "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/capitals/6.jpg"
+  ],
+  "video": "https://raw.githubusercontent.com/confidencemomoh177-sketch/molly-posts/2eea830a2eef9431d485e0f3551e834d1ceae57d/european-christmas-markets/carousels/capitals/video.mp4",
+  "instagram_format": "REEL",
+  "vo": "Four capitals for a Christmas city break.\nVienna's Rathausplatz, Tivoli in Copenhagen, the Grand-Place in Brussels, and Edinburgh's market below the castle, then Hogmanay.\nLink in bio.",
+  "music": "markets_we_wish_musicbox.wav",
+  "metricool_ids": {
+   "tiktok": 466649030,
+   "instagram": 466649096
   },
   "status": "scheduled"
  }

@@ -104,3 +104,11 @@ Never give away more than one page a week; the sample page (page 1) stays fixed.
 - The site's green "Snuggle Woods Story Club" section (#signup) posts to MailerLite form 203277074897568908 (account 2770709). Double opt-in is on.
 - Confirmed sign-ups join the group "Website sign-ups (free coloring page)". The automation "Welcome – free coloring page" then sends the welcome email with both free PDFs.
 - The welcome email links to the stable PDF URLs, so the weekly free-page rotation needs no MailerLite change. Don't touch the form or the automation unless Charlize asks.
+
+## Week 7 changes (Dec 14–20, approved Dec 13)
+- Instagram: 1 reel a day only, at 13:00 (reach was ~0; Account status check pending with Charlize). TikTok/YouTube/Pinterest stay at 3 a day.
+- No carousel videos. "Find golden star #N" format dropped.
+- 20:00 slot = one gift post a day ("print it tonight"), rotating countdown / activity / coloring / bundle product pages.
+- More tracing/writing and draw-your-own prompts (tracing was the best TikTok format in week 6).
+- Activity-book gift posts: don't append the extra "Free printables in bio." line (caption already says "link in bio").
+- Page supply: A52 was the last unused tracing page; countdown pages almost all used. Unused coloring pages remain (≈32–35, 38, 42–44, 46, 47, 49, 50 — verify against posted.json).
